@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+body{
+    background-color: lightgrey;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    width: 500px;
+    height: 300px;
+    display: flex;
+    background-color: white;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.container{
+    width: 250px;
+    height: 300px;
+    background-color: darkblue;
+    padding: 20px;
+    border-radius: 20px;
+}
+.result-card h4{
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 15px;
+    
+}
+.score-circle{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(29, 29, 107);
+    border-radius: 50%; 
+  justify-content: center;
+    align-items:center;    
+    margin: 20px auto;
+}
+.score-circle h1{
+    color: white;
+    font-size: 40px;
+    margin-top: 18px;
+    margin-left: 20px;
+    position: absolute;
+}
+.score-circle p{
+    color:rgb(110, 105, 105);
+    font-size: 14px;
+    position: absolute;
+    transform: translate(70% ,400%);
+}
+.container h2{
+    color: white;
+    text-align: center;
+    margin-bottom: 8px;
+
+}
+.desc{
+    color: gray;
+    margin: 5px 10px 0 10px;
+    line-break:normal;
+}
+.summary-card{
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.summary-card h3{
+    margin-top: 30px;
+    padding: 15px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+}
+.row-reaction{
+    background-color:lightcyan;
+    width: 180px;
+    height: 30px;
+    padding: 10px;
+    margin-left: 15px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+}
+.one{
+    color: orangered;
+    font-weight: 300;
+    margin-left: 4px;
+}
+span{
+    justify-content: center;
+    margin-left: 30px;
+}
+.row-memory{
+     background-color: lightgoldenrodyellow;
+    width: 180px;
+    height: 30px;
+    padding: 10px;
+    margin-left: 15px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+
+}
+.two{
+     color: rgb(158, 158, 24);
+    font-weight: 300;
+    margin-left: 4px;
+
+}
+.row-verbal{
+     background-color: lightgreen;
+    width: 180px;
+    height: 30px;
+    padding: 10px;
+    margin-left: 15px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+.three{
+     color: green;
+    font-weight: 300;
+    margin-left: 4px;
+}
+.row-visual{
+     background-color:cadetblue;
+    width: 180px;
+    height: 30px;
+    padding: 10px;
+    margin-left: 15px;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+.four{
+     color: blue;
+    font-weight: 300;
+    margin-left: 4px;
+}
+.summary-card button{
+    background-color: black;
+    color: white;
+    width: 150px;
+    margin-top: 18px;
+    margin-left: 40px;
+    height: 30px;
+    border-radius: 30px;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
